@@ -1,4 +1,14 @@
-import brandJson from "../../brand.json";
+// brand.json is optional at build time: a static import would break a fresh clone that has none yet.
+// require.context is resolved by webpack and matches nothing when the file is missing.
+declare const require: {
+  context(dir: string, deep: boolean, filter: RegExp): { keys(): string[]; (key: string): unknown };
+};
+const brandFiles = require.context("../..", false, /^\.\/brand\.json$/);
+
+/** Same colours as brand.json.example, used until brand.json is created. */
+const fallback = { colors: { background: "#0D0F1A", cards: "#1A1D2E", accent: "#6366F1", text: "#FFFFFF" } };
+
+const brandJson: unknown = brandFiles.keys().length ? brandFiles(brandFiles.keys()[0]) : fallback;
 
 /**
  * Single source of truth for colour in every Remotion scene.

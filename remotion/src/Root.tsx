@@ -1,6 +1,5 @@
 import { Composition } from "remotion";
 import { MotionGraphicsScene } from "./MotionGraphicsScene";
-import { EspressoCompositions } from "./espresso";
 import { LogoSlam } from "./components/LogoSlam";
 import { brand } from "./brand";
 
@@ -47,10 +46,6 @@ export const RemotionRoot: React.FC = () => {
         <Composition id="PricingTable" component={PricingTable} ... />
       */}
 
-      {/* AI Espresso community intro (16:9, Skool): EspHookOverlay, EspSkillOverlay, EspProblemPanel,
-          EspBeforeAfter, EspPricingPanel, EspPathsScene, EspGiftsPanel, EspCloseOverlay */}
-      <EspressoCompositions />
-
       {/* Logo slam, 9:16, 3 seconds */}
       <Composition
         id="LogoSlam"
@@ -61,8 +56,8 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
         defaultProps={{
           accentWord: "AI",
-          title: "ESPRESSO",
-          tagline: "by LocalX",
+          title: "BRAND",
+          tagline: "Your tagline",
           accentColor: brand.accent,
           backgroundColor: brand.background,
           cardColor: brand.cards,

@@ -185,7 +185,7 @@ FFmpeg's default VP9 decoder **drops the alpha without any warning** (the avatar
 
 ```python
 from avatar_layer import input_args
-cmd = ["ffmpeg", "-i", "V4Promise.mp4", *input_args("avatar_seg2.webm"), "-filter_complex",
+cmd = ["ffmpeg", "-i", "my-video.mp4", *input_args("avatar_seg2.webm"), "-filter_complex",
        "[1:v]crop=1080:760:0:430[band];[0:v][band]overlay=0:0:format=auto[v]", "-map", "[v]", ...]
 ```
 

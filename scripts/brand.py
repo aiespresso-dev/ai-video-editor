@@ -32,7 +32,7 @@ all computed from the brand colours so a new brand never needs extra keys:
     accent_dark = darken(accent, 0.15)          pressed / hover accent
     shadow      = darken(background, 0.60)      caption outline and drop shadow, sheet backdrop
 
-On the AI Espresso brand (#0D0F1A / #1A1D2E / #6366F1 / #FFFFFF) this gives border #2A2D3D,
+On the example brand (#0D0F1A / #1A1D2E / #6366F1 / #FFFFFF) this gives border #2A2D3D,
 muted #A3A4A8, faint #6E6F76, panel #151726, highlight #A9ABF7, accent_dark #5457CD,
 shadow #080910 - close to the hand-picked values used before brand.json existed.
 
@@ -149,7 +149,7 @@ def validate(data) -> list:
     if not isinstance(data, dict):
         return ["top level must be a JSON object"]
     if not isinstance(data.get("name"), str) or not data["name"].strip():
-        p.append("name: missing (the brand name, e.g. \"AI Espresso\")")
+        p.append("name: missing (the brand name, e.g. \"My Brand\")")
     mode = data.get("mode")
     if mode not in MODES:
         p.append(f"mode: {mode!r} must be one of {', '.join(MODES)}")

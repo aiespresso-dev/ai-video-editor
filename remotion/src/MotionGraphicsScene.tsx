@@ -7,12 +7,13 @@ import {
 } from "remotion";
 import { brand, rgba } from "./brand";
 
-interface SceneProps {
+// A type alias, not an interface: <Composition> needs props assignable to Record<string, unknown>.
+type SceneProps = {
   title: string;
   subtitle: string;
   accentColor: string;
   backgroundColor: string;
-}
+};
 
 /**
  * Example motion graphics scene demonstrating Remotion capabilities.

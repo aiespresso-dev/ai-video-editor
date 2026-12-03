@@ -223,6 +223,3 @@ The skills describe 4.0.548 and we run 4.0.547: check an API exists before relyi
 | `PricingReveal` | Price slams in, shrinks into a header |
 | `LogoSlam` | Brand title slam with tagline |
 
-### Also useful: `remotion/src/espresso/kit.tsx`
-
-`PushImg` (Ken Burns on a still), `Frame`, `Pill`, `Plate`, `Backdrop`, `DrawBar`, `Label`, `Accent`.
