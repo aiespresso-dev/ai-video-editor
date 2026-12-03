@@ -1,0 +1,37 @@
+{
+  "name": "video-editing-remotion",
+  "version": "1.0.0",
+  "description": "Remotion motion graphics renderer for the video editing skill",
+  "scripts": {
+    "start": "npx remotion studio",
+    "build": "npx remotion render",
+    "render": "npx remotion render src/index.ts"
+  },
+  "dependencies": {
+    "@curvable/motion": "github:Curvable/motion#48aa412b5f4a15d5a31fe02f6e7e43e654ca091a",
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/effects": "^4.0.547",
+    "@remotion/google-fonts": "4.0.547",
+    "@remotion/lottie": "^4.0.547",
+    "@remotion/media-utils": "4.0.547",
+    "@remotion/motion-blur": "^4.0.0",
+    "@remotion/paths": "^4.0.0",
+    "@remotion/player": "^4.0.0",
+    "@remotion/three": "^4.0.547",
+    "@remotion/transitions": "^4.0.0",
+    "@types/three": "^0.187.0",
+    "culori": "^4.0.2",
+    "lottie-web": "^5.13.0",
+    "ogl": "^1.0.11",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.0",
+    "remotion-bits": "^0.2.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.0.0"
+  }
+}

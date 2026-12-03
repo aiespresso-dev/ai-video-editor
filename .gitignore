@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+remotion/node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Personal config (created on first run via onboarding)
+brand.json
+.env
+
+# Session files
+HANDOFF.md
+CLAUDE.md
+preferences.md
+
+# Working files
+Edit/
+Output/
+Raw/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Local only, not published
+remotion/src/video[4-8]/
+sounds/mixkit-*
+scripts/download_sfx.py

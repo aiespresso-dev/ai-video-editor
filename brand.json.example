@@ -1,0 +1,35 @@
+{
+  "name": "YOUR_BRAND_NAME",
+  "mode": "recorded",
+
+  "colors": {
+    "background": "#0D0F1A",
+    "cards": "#1A1D2E",
+    "accent": "#6366F1",
+    "text": "#FFFFFF"
+  },
+
+  "logos": {
+    "primary": "Raw/brand/your-logo.png",
+    "secondary": "Raw/brand/your-secondary-logo.png"
+  },
+
+  "fonts": {
+    "heading": "Inter Bold",
+    "body": "Inter Regular"
+  },
+
+  "recorded_mode": {
+    "caption_style": "white_pill",
+    "caption_position": "bottom_third"
+  },
+
+  "ai_mode": {
+    "avatar_tool": "heygen",
+    "heygen_avatar_id": "YOUR_HEYGEN_AVATAR_ID",
+    "voice_tool": "elevenlabs",
+    "voice_id": "YOUR_ELEVENLABS_VOICE_ID",
+    "voice_name": "YOUR_VOICE_NAME",
+    "avatar_output": "webm_transparent"
+  }
+}

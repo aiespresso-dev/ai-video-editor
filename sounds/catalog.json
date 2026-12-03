@@ -1,0 +1,266 @@
+{
+  "version": "1.0",
+  "source": "ElevenLabs SFX v3",
+  "elevenlabs_flow_id": "W1iW5YJ4znsAX6kx85eR",
+  "license": "Commercial use — requires ElevenLabs paid plan",
+  "normalized_to": "-20 LUFS, -1.5 dBFS ceiling",
+  "sounds": [
+    {
+      "id": "click_01",
+      "file": "click_01.mp3",
+      "category": "click",
+      "tags": ["ui", "tap", "caption", "word-appear"],
+      "trigger": "caption_word_appear",
+      "description": "Soft subtle UI click, digital interface tap",
+      "duration_target": 0.3,
+      "level_db": -25,
+      "prompt": "Soft subtle UI click sound, digital interface tap, clean and minimal, very short"
+    },
+    {
+      "id": "click_02",
+      "file": "click_02.mp3",
+      "category": "click",
+      "tags": ["ui", "tap", "caption", "word-appear"],
+      "trigger": "caption_word_appear",
+      "description": "Soft subtle UI click variant",
+      "duration_target": 0.3,
+      "level_db": -25,
+      "prompt": "Soft subtle UI click sound, digital interface tap, clean and minimal, very short"
+    },
+    {
+      "id": "pop_01",
+      "file": "pop_01.mp3",
+      "category": "pop",
+      "tags": ["bubble", "appear", "element", "graphic"],
+      "trigger": "graphic_appear",
+      "description": "Soft bubble pop, UI element appearing",
+      "duration_target": 0.3,
+      "level_db": -30,
+      "prompt": "Soft bubble pop sound effect, gentle UI element appearing, light and airy, very short"
+    },
+    {
+      "id": "pop_02",
+      "file": "pop_02.mp3",
+      "category": "pop",
+      "tags": ["bubble", "appear", "element", "graphic"],
+      "trigger": "graphic_appear",
+      "description": "Soft bubble pop variant",
+      "duration_target": 0.3,
+      "level_db": -30,
+      "prompt": "Soft bubble pop sound effect, gentle UI element appearing, light and airy, very short"
+    },
+    {
+      "id": "whoosh_01",
+      "file": "whoosh_01.mp3",
+      "category": "whoosh",
+      "tags": ["transition", "sweep", "zoom", "movement"],
+      "trigger": "layout_transition",
+      "description": "Quick smooth whoosh, air sweep left to right",
+      "duration_target": 0.5,
+      "level_db": -24,
+      "prompt": "Quick smooth whoosh transition sound, air sweep left to right, modern clean, short"
+    },
+    {
+      "id": "whoosh_02",
+      "file": "whoosh_02.mp3",
+      "category": "whoosh",
+      "tags": ["transition", "sweep", "zoom", "movement"],
+      "trigger": "layout_transition",
+      "description": "Quick smooth whoosh variant",
+      "duration_target": 0.5,
+      "level_db": -24,
+      "prompt": "Quick smooth whoosh transition sound, air sweep left to right, modern clean, short"
+    },
+    {
+      "id": "riser_01",
+      "file": "riser_01.mp3",
+      "category": "riser",
+      "tags": ["tension", "build", "section-change", "suspense"],
+      "trigger": "before_section_change",
+      "description": "Cinematic tension riser, electronic rising tone",
+      "duration_target": 2.0,
+      "level_db": -20,
+      "prompt": "Cinematic tension riser sound, building suspense, electronic rising tone sweeping up, 2 seconds"
+    },
+    {
+      "id": "riser_02",
+      "file": "riser_02.mp3",
+      "category": "riser",
+      "tags": ["tension", "build", "section-change", "suspense"],
+      "trigger": "before_section_change",
+      "description": "Cinematic tension riser variant",
+      "duration_target": 2.0,
+      "level_db": -20,
+      "prompt": "Cinematic tension riser sound, building suspense, electronic rising tone sweeping up, 2 seconds"
+    },
+    {
+      "id": "riser_03",
+      "file": "riser_03.mp3",
+      "category": "riser",
+      "tags": ["tension", "build", "section-change", "suspense"],
+      "trigger": "before_section_change",
+      "description": "Cinematic tension riser third variant",
+      "duration_target": 2.0,
+      "level_db": -20,
+      "prompt": "Cinematic tension riser sound, building suspense, electronic rising tone sweeping up, 2 seconds"
+    },
+    {
+      "id": "impact_01",
+      "file": "impact_01.mp3",
+      "category": "impact",
+      "tags": ["hit", "boom", "emphasis", "keyword", "bass-drop"],
+      "trigger": "keyword_emphasis",
+      "description": "Deep low bass impact hit, cinematic boom",
+      "duration_target": 0.5,
+      "level_db": -18,
+      "prompt": "Deep low bass impact hit, cinematic boom, punchy sub drop for emphasis, very short"
+    },
+    {
+      "id": "impact_02",
+      "file": "impact_02.mp3",
+      "category": "impact",
+      "tags": ["hit", "boom", "emphasis", "keyword", "bass-drop"],
+      "trigger": "keyword_emphasis",
+      "description": "Deep bass impact hit variant",
+      "duration_target": 0.5,
+      "level_db": -18,
+      "prompt": "Deep low bass impact hit, cinematic boom, punchy sub drop for emphasis, very short"
+    },
+    {
+      "id": "tick_01",
+      "file": "tick_01.mp3",
+      "category": "tick",
+      "tags": ["list", "item", "notification", "subtle"],
+      "trigger": "list_item_appear",
+      "description": "Small subtle tick, light notification tap",
+      "duration_target": 0.2,
+      "level_db": -28,
+      "prompt": "Small subtle tick sound, light notification tap, minimal digital UI feedback, very short 0.2 seconds"
+    },
+    {
+      "id": "tick_02",
+      "file": "tick_02.mp3",
+      "category": "tick",
+      "tags": ["list", "item", "notification", "subtle"],
+      "trigger": "list_item_appear",
+      "description": "Small subtle tick variant",
+      "duration_target": 0.2,
+      "level_db": -28,
+      "prompt": "Small subtle tick sound, light notification tap, minimal digital UI feedback, very short 0.2 seconds"
+    },
+    {
+      "id": "typing_01",
+      "file": "typing_01.mp3",
+      "category": "typing",
+      "tags": ["keyboard", "text-animation", "loop"],
+      "trigger": "text_typing_animation",
+      "description": "Fast keyboard typing, mechanical keys",
+      "duration_target": 2.0,
+      "level_db": -25,
+      "prompt": "Fast keyboard typing sound, mechanical keys being pressed rapidly, modern laptop typing, 2 seconds"
+    },
+    {
+      "id": "ding_01",
+      "file": "ding_01.mp3",
+      "category": "ding",
+      "tags": ["notification", "achievement", "chime", "positive"],
+      "trigger": "achievement_moment",
+      "description": "Pleasant notification ding, bright positive chime",
+      "duration_target": 0.5,
+      "level_db": -22,
+      "prompt": "Pleasant notification ding, bright positive achievement chime, clean digital bell, very short"
+    },
+    {
+      "id": "ding_02",
+      "file": "ding_02.mp3",
+      "category": "ding",
+      "tags": ["notification", "achievement", "chime", "positive"],
+      "trigger": "achievement_moment",
+      "description": "Pleasant notification ding variant",
+      "duration_target": 0.5,
+      "level_db": -22,
+      "prompt": "Pleasant notification ding, bright positive achievement chime, clean digital bell, very short"
+    },
+    {
+      "id": "cymbal_reverse_01",
+      "file": "cymbal_reverse_01.mp3",
+      "category": "cymbal_reverse",
+      "tags": ["cinematic", "transition", "swell", "build"],
+      "trigger": "major_transition",
+      "description": "Smooth cinematic reverse cymbal swell building to peak",
+      "duration_target": 1.5,
+      "level_db": -20,
+      "prompt": "Smooth cinematic reverse cymbal swell, gradually building from silence to a bright shimmer peak, clean and polished, studio quality, 1.5 seconds"
+    },
+    {
+      "id": "glitch_01",
+      "file": "glitch_01.mp3",
+      "category": "glitch",
+      "tags": ["tech", "digital", "error", "stinger"],
+      "trigger": "tech_moment",
+      "description": "Quick sharp tech glitch stinger, brief electronic data corruption",
+      "duration_target": 0.3,
+      "level_db": -24,
+      "prompt": "Quick sharp tech glitch stinger, brief electronic data corruption burst, modern and clean like a UI error flash, 0.3 seconds"
+    }
+  ],
+  "trigger_map": {
+    "caption_word_appear": {
+      "sounds": ["click_01", "click_02"],
+      "frequency": "every_word_or_group",
+      "notes": "Rotate between variants. Skip when another sound plays on the same frame."
+    },
+    "graphic_appear": {
+      "sounds": ["pop_01", "pop_02"],
+      "frequency": "each_graphic",
+      "notes": "Play when a graphic overlay appears or a new element enters frame."
+    },
+    "layout_transition": {
+      "sounds": ["whoosh_01", "whoosh_02"],
+      "frequency": "each_layout_change",
+      "notes": "Only for real movement (zoom, slide, layout change). Never on hard cuts."
+    },
+    "before_section_change": {
+      "sounds": ["riser_01", "riser_02", "riser_03"],
+      "frequency": "each_section_boundary",
+      "notes": "Start 2s before the section ends, peak on the cut. Rotate — never same riser twice in a row."
+    },
+    "keyword_emphasis": {
+      "sounds": ["impact_01", "impact_02"],
+      "frequency": "1_per_section_max",
+      "notes": "On the most important word of each section. Align the peak with the word's first frame."
+    },
+    "list_item_appear": {
+      "sounds": ["tick_01", "tick_02"],
+      "frequency": "each_list_item",
+      "notes": "When bullet points, checklist items, or table rows appear."
+    },
+    "text_typing_animation": {
+      "sounds": ["typing_01"],
+      "frequency": "during_typing",
+      "notes": "Loop under text that types on letter by letter. Fade out when typing stops."
+    },
+    "achievement_moment": {
+      "sounds": ["ding_01", "ding_02"],
+      "frequency": "sparse",
+      "notes": "For positive reveals: price drops, feature announcements, results. Max 2-3 per video."
+    },
+    "major_transition": {
+      "sounds": ["cymbal_reverse_01"],
+      "frequency": "sparse",
+      "notes": "For major section transitions only. Max 2 per video. Peak on the cut."
+    },
+    "tech_moment": {
+      "sounds": ["glitch_01"],
+      "frequency": "sparse",
+      "notes": "For tech-related emphasis: code, data, digital UI moments. Max 3 per video."
+    }
+  },
+  "placement_rules": {
+    "no_repeat_within_seconds": 2.0,
+    "max_simultaneous_sfx": 2,
+    "sfx_under_voice_reduction_db": -6,
+    "rotate_variants": true,
+    "priority_order": ["impact", "riser", "cymbal_reverse", "whoosh", "ding", "pop", "glitch", "click", "tick", "typing"]
+  }
+}

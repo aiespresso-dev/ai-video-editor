@@ -1,0 +1,8 @@
+{
+  "clock-timer": { "#021030": "text", "#F57800": "accent" },
+  "document": { "#000000": "text" },
+  "folder-opening": { "#F1F1F1": "highlight", "#FFFFFF": "text" },
+  "loading-gears": { "#466FF4": "accent" },
+  "rocket-launch": { "#000000": "text", "#FFFFFF": "background" },
+  "success-check": { "#59B189": "accent", "#FFFFFF": "text" }
+}
