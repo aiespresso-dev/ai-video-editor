@@ -79,7 +79,7 @@ Your project folder:
 
 ## Made By
 
-Built by [LocalX](https://localx.world) for the [AI Espresso](https://localx.world/ai-espresso) community.
+Built for the [AI Espresso](https://localx.world/ai-espresso) community.
 
 Want video tutorials, premium motion templates, and community support? Join AI Espresso.
 
