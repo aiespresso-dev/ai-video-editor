@@ -13,7 +13,8 @@ Usage:
 brand.json (see brand.py).
 
 The project directory should contain:
-    Raw/footage/     main footage clips (b-roll goes in Raw/footage/broll/, which is not scanned)
+    Raw/footage/     main footage clips
+    Raw/broll/       b-roll clips (not joined into the main cut)
     Raw/references/  reference reels (optional)
     Raw/music/       SFX and music (optional)
     Raw/brand/       logo files named in brand.json, fonts (optional)
@@ -309,8 +310,8 @@ class Composer:
     # === Phase 1: Digest ===
 
     def digest_footage(self) -> list[MediaInfo]:
-        """Probe and analyze the main footage in Raw/footage/ (subfolders such as broll/ are not
-        scanned). In AI mode, falls back to the avatar clips in Edit/avatar/."""
+        """Probe and analyze the main footage in Raw/footage/ (subfolders are not
+        scanned; b-roll lives in Raw/broll/). In AI mode, falls back to the avatar clips in Edit/avatar/."""
         def videos(d):
             return [c for ext in ("mp4", "mov", "webm", "mkv") for c in sorted(d.glob(f"*.{ext}"))]
 

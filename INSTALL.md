@@ -63,7 +63,7 @@ Create this folder structure in your project. Put your files in `Raw/` — Claud
 ```
 Raw/                  ← You provide these
   footage/            ← Your video clips (main footage)
-  footage/broll/      ← B-roll clips
+  broll/              ← B-roll clips
   screenshots/        ← Screen captures
   avatar/             ← Your headshot photo (for HeyGen)
   music/              ← Background music tracks (.mp3)

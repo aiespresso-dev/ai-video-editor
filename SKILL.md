@@ -36,7 +36,9 @@ Saves as `mode`: `"recorded"`, `"ai"` or `"both"`.
 
 **Step 3 - Voice and avatar (AI or both only; recorded-only skips this, the voice comes from the footage)**
 
-> **Do you already have a HeyGen avatar?** Give me its avatar ID, or I'll help you create one with the HeyGen tools.
+Check `Raw/avatar/` for a photo of the user before asking. If there is one and they have no HeyGen avatar yet, confirm the file and offer to create the avatar from it.
+
+> **Do you already have a HeyGen avatar?** Give me its avatar ID, or put a photo of yourself in `Raw/avatar/` and I'll help you create one with the HeyGen tools.
 > **Which ElevenLabs voice should narrate?** Give me the voice ID, or I'll help you pick one.
 
 Use the HeyGen and ElevenLabs connectors to list or create what they need (look up avatars and voices with the connectors, never from memory).
@@ -175,7 +177,7 @@ In recorded mode a music bed is recommended, not required.
 Project/
   Raw/              what you provide
     footage/        main video clips (.mp4, .mov, .webm)
-      broll/        b-roll and screen recordings, including approved web downloads (not joined into the main cut)
+    broll/          b-roll and screen recordings, including approved web downloads (not joined into the main cut)
     avatar/         headshot for HeyGen avatar creation
     screenshots/    static images (.png, .jpg)
     music/          background music tracks and your own SFX
@@ -192,9 +194,9 @@ Project/
 ```
 
 Rules:
-- **Originals:** never modify, move, rename or delete anything in `Raw/`. The only thing you may add there is a web asset the user approved (section 6), as a new file in `Raw/brand/` or `Raw/footage/broll/`.
+- **Originals:** never modify, move, rename or delete anything in `Raw/`. The only thing you may add there is a web asset the user approved (section 6), as a new file in `Raw/brand/` or `Raw/broll/`.
 - **Your files:** everything you make goes in `Edit/`. `Output/` receives approved final videos only.
-- **B-roll:** keep it in `Raw/footage/broll/`. `composer.py` joins every video directly in `Raw/footage/` into the main cut.
+- **B-roll:** keep it in `Raw/broll/`. `composer.py` joins every video directly in `Raw/footage/` into the main cut.
 - **Versions:** each version is new files named `v1`, `v2`, … Never overwrite a previous version.
 - **References:** used for **style**, not content. Copy the layout, pacing and feel, never someone else's footage.
 
@@ -325,7 +327,7 @@ Read `references/graphics.md` and `references/motion-effects.md`.
 
 Rules:
 - Time every graphic to the exact word it illustrates. What is on screen must always match what is being said.
-- Use the user's screenshots and assets from `Raw/screenshots/`, `Raw/brand/` and `Raw/footage/broll/` — do NOT skip them.
+- Use the user's screenshots and assets from `Raw/screenshots/`, `Raw/brand/` and `Raw/broll/` — do NOT skip them.
 - **Brand colours and logo:** always from `brand.json` (`colors.background`, `colors.cards`, `colors.accent`, `colors.text`; logos under `logos`). Remotion components and all scripts read them from there. Never type a colour value into a scene, an HTML graphic or a script.
 - **AI mode:** motion graphics are mandatory (they break up the AI face). **Recorded mode:** use them as needed, not mandatory.
 
@@ -333,7 +335,7 @@ Rules:
 
 **Propose first, download or generate only after consent.** This covers every logo, image and clip you need.
 
-1. Check `Raw/brand/`, `Raw/screenshots/` and `Raw/footage/` (including `broll/`) first.
+1. Check `Raw/brand/`, `Raw/screenshots/`, `Raw/footage/` and `Raw/broll/` first.
 2. **Third-party brands and products:** whenever the script mentions one (HeyGen, Claude, TikTok, YouTube, etc.), use web image search to find its official logo or a relevant image. Prefer the company's own press or brand page.
 3. **Other B-roll** (any image or clip needed): propose what it shows, where it goes, and whether you would find it on the web or generate it (OpenArt). For generation, say that it uses their OpenArt credits.
 4. **Show each web find** before downloading: a thumbnail (embed or link the image from its URL), the source page, and any usage terms you saw. Then ask: "Want me to use this? Yes/No". One answer per asset, unless the user approves several at once.
@@ -343,7 +345,7 @@ Rules:
 | Asset | Save to |
 |---|---|
 | Logos | `Raw/brand/` |
-| Web images and clips | `Raw/footage/broll/` |
+| Web images and clips | `Raw/broll/` |
 | Generated B-roll (OpenArt) | `Edit/work/<video>/generated-broll/` |
 
 Use only assets the user is allowed to use. **Never download or generate without explicit consent.** "Skip review" does not count as consent, and neither does approving the storyboard.

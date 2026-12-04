@@ -18,6 +18,15 @@ preferences.md
 
 # Working files
 Edit/
+Raw/*
+!Raw/README.md
+!Raw/brand/
+!Raw/footage/
+!Raw/avatar/
+!Raw/references/
+!Raw/screenshots/
+!Raw/music/
+!Raw/broll/
 Raw/brand/*
 Raw/footage/*
 Raw/avatar/*
@@ -26,8 +35,7 @@ Raw/screenshots/*
 Raw/music/*
 Raw/broll/*
 Output/*
-!Raw/**/.gitkeep
-!Raw/README.md
+!Raw/*/.gitkeep
 !Output/.gitkeep
 
 # OS files
