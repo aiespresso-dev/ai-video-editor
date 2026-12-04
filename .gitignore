@@ -18,8 +18,17 @@ preferences.md
 
 # Working files
 Edit/
-Output/
-Raw/
+Raw/brand/*
+Raw/footage/*
+Raw/avatar/*
+Raw/references/*
+Raw/screenshots/*
+Raw/music/*
+Raw/broll/*
+Output/*
+!Raw/**/.gitkeep
+!Raw/README.md
+!Output/.gitkeep
 
 # OS files
 .DS_Store
