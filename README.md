@@ -33,7 +33,7 @@ Turn raw footage into professional short-form videos (TikTok, Reels, Shorts) usi
 ## Quick Start
 
 ```bash
-git clone https://github.com/Soso1900/ai-video-editor.git
+git clone https://github.com/aiespresso-dev/ai-video-editor.git
 cd ai-video-editor
 cp brand.json.example brand.json   # or let Claude create it on first run
 cd remotion && npm install && cd ..

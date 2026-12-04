@@ -24,7 +24,7 @@ You can skip both if you only edit your own recorded footage.
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/Soso1900/ai-video-editor.git
+git clone https://github.com/aiespresso-dev/ai-video-editor.git
 cd ai-video-editor
 
 # 2. Install Remotion dependencies (motion graphics engine)
