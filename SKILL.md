@@ -81,7 +81,7 @@ The footage-type question only settles `both`. Detect it from what is in `Raw/fo
 |---|---|---|
 | Voice | Extracted from the footage (transcribe it) | ElevenLabs, `voice_id` from `ai_mode` in brand.json, via the ElevenLabs connector |
 | Picture | Camera / phone / screen recording | HeyGen avatar (`ai_mode` in brand.json); background depends on layout, see "HeyGen avatar: background choice" |
-| Captions | From the transcription; style-driven, can be optional if the reference has none | From the script; **mandatory**, larger |
+| Captions | From the transcription; style-driven, can be optional if the reference has none | From the script; **mandatory on face shots**, larger; on graphic scenes, the headline is the caption |
 | Pacing | Tighten natural pauses (to ~0.25 s) | Add micro-pauses (0.1-0.3 s) to the too-fluid AI speech |
 | Face exposure | No limit | Max 3-4 s before an overlay, caption motion or cutaway |
 | Sound | Standard enhancement, moderate music, SFX every 3-5 s | Heavier layers to compensate for flat AI delivery: stronger music, SFX every 2-3 s |
@@ -89,7 +89,15 @@ The footage-type question only settles `both`. Detect it from what is in `Raw/fo
 | Motion graphics | As needed, not mandatory | **Mandatory**, to break up the AI face |
 | Retakes / quality | Find retakes, keep the last clean take | No retakes; rate each segment (clean / usable / cut), see `references/ai-mode.md` |
 
-Rules marked AI-only in this skill (face time limit, mandatory captions, mandatory graphics, mandatory music, micro-pauses) apply **only** when the video is in AI mode. Details: `references/ai-mode.md` (AI) and `references/editing-rules.md` (both).
+Rules marked AI-only in this skill (face time limit, mandatory captions, mandatory graphics, mandatory music, micro-pauses) apply **only** when the video is in AI mode. **Caption rule (AI mode):** captions are mandatory on face shots; on graphic scenes, the headline is the caption. Hide captions while a graphic headline shows the same words. Graphic headlines count as captions for sound-off readability, so a graphic scene whose headline does not carry the spoken words still needs captions.
+
+Details: `references/ai-mode.md` (AI) and `references/editing-rules.md` (both).
+
+### Voice settings (AI mode)
+
+- Voice: `ai_mode.voice_id` from `brand.json`.
+- **Pace:** target 170-185 words per minute. With ElevenLabs `eleven_v4`, add the `[speed: fast]` tag to reach it. The tag is a direction, not a spoken word: keep it out of captions and the caption transcript.
+- Check the generated audio (words divided by minutes) and the HeyGen lip sync on it before building.
 
 ### Avatar style (AI mode and both-mode AI videos only)
 
@@ -308,8 +316,9 @@ The CaptionRenderer (`scripts/caption_renderer.py`) handles this. It produces an
 
 Read `references/editing-rules.md` for safe areas and caption rules.
 
-- Match the reference style, or use defaults: bold sans-serif, 1–3 words, white with shadow, keyword in accent colour.
-- **AI mode:** captions come from the script, are MANDATORY and larger — they draw the eye from the AI face.
+- Match the reference style, or use the default `phrase_build` (sentence case, words rise and sharpen into a phrase, one accent keyword, pill or bottom-darkening). The previous ALL CAPS look is available as `impact`. Both are specified in `references/editing-rules.md` ("Caption styles").
+- **The renderer only draws the `impact`-type looks.** `caption_renderer.py` and `composer.py` do not implement `phrase_build` or hide captions during graphic headlines yet: build those in Remotion or a custom compositor (see "Custom graphics / layouts" above).
+- **AI mode:** captions come from the script, are MANDATORY on face shots and larger — they draw the eye from the AI face. On graphic scenes, the headline is the caption.
 - **Recorded mode:** captions come from the transcription and follow the reference style; they can be optional if the reference doesn't use them. Caption style and position default from `recorded_mode` in brand.json.
 - Caption colours (text, keyword highlight) come from `colors` in brand.json.
 - The renderer outputs PNG frame sequences that the composer overlays with FFmpeg.
@@ -351,6 +360,8 @@ Rules:
 Use only assets the user is allowed to use. **Never download or generate without explicit consent.** "Skip review" does not count as consent, and neither does approving the storyboard.
 
 ### Motion graphics rules
+
+**Show the product doing the action before using a text card.** Prefer: app windows, timelines, progress bars, typing prompts. Avoid: plain text cards listing features.
 
 1. Search `remotion-bits`, `@curvable/motion` and Clippkit for an existing component **before** building one from scratch (`references/motion-library.md`).
 2. Every scene has depth layers (particle background, gradient, grid). Transparent overlays composited over footage are the exception.
@@ -529,7 +540,8 @@ Before showing any version, review it yourself:
 - [ ] Hook grabs attention in first 2 seconds
 - [ ] Energy arc matches the template from `references/pacing.md`
 - [ ] AI mode only: no bare AI face visible for >3–4s without overlay/caption
-- [ ] AI mode only: captions cover every spoken phrase, motion graphics present, music bed present
+- [ ] AI mode only: every spoken phrase is readable with sound off (captions on face shots, headline on graphic scenes), motion graphics present, music bed present
+- [ ] No words shown twice (captions hidden where a graphic headline says them)
 - [ ] Colours and logo match `brand.json`
 
 **Sound checks:**

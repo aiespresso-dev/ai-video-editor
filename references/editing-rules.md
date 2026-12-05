@@ -31,21 +31,38 @@ These are the rules that apply to every short-form edit. Apply them before showi
 
 All text and captions must stay inside the safe area.
 
+### Caption styles
+
+**`phrase_build` (default)**
+- Sentence case, not ALL CAPS.
+- Words rise and sharpen (blur to sharp) one by one, building into a phrase.
+- One keyword per phrase gets a gradient or italic accent in the brand accent colour (`colors.accent`).
+- Optional large second tier for key lines.
+- Backing: a pill, or a darkened lower part of the frame. No heavy outline.
+- Position follows the layout (for example on the split divider, above the head, or on the chest), not a fixed lower third. Safe areas still apply and the eyes and mouth stay clear.
+
+**`impact` (option)**
+- ALL CAPS, bold sans-serif, 1–3 words, white with outline or shadow, word-by-word pop, keyword in the accent colour, lower third.
+
+**Duplicate text:** hide captions while a graphic headline shows the same words. The headline counts as the caption for sound-off viewing.
+
+**Tool support:** `caption_renderer.py` draws only `impact`-type looks (`outline`, `white_pill`). `phrase_build` has to be built in Remotion or a custom compositor. `brand.json` `recorded_mode.caption_style` still accepts only `white_pill` or `outline`.
+
 ### Recorded mode
 
 - Captions come from the transcription.
-- Follow the reference style. Common defaults: 1–3 words per caption, heavy sans-serif, white with a subtle shadow or small black box behind, keyword in a highlight colour or italic serif.
+- Follow the reference style. Without one, use `phrase_build`.
 - Captions appear on the word, not before it.
-- Never over the eyes or mouth. Under the chin works well for full-face shots.
+- Never over the eyes or mouth. Position follows the layout.
 
 ### AI mode (mandatory captions)
 
 - Captions come from the script (word timings from the transcript).
-- Captions are **mandatory** in AI mode — they draw the viewer's eye away from the AI face and mask lip-sync imperfections.
+- Captions are **mandatory on face shots; on graphic scenes, the headline is the caption** — on face shots they draw the viewer's eye away from the AI face and mask lip-sync imperfections.
 - Use **larger** captions than recorded mode: fill ~45–50 % of frame width (vs ~35–40 % in recorded mode).
-- Prefer **word-by-word pop animation** (each word scales from 0 to 100 % as it appears) to keep visual energy high.
+- Animate word by word: rise and sharpen in `phrase_build`, scale pop in `impact`.
 - **Keyword colouring** is more important in AI mode — it creates additional visual interest that compensates for the AI avatar's limited expressiveness.
-- Position captions in the lower third, overlapping the chin/chest area of the AI avatar — this strategically covers the region where lip-sync artifacts are most visible.
+- Position follows the layout. On full-face shots, the chin/chest area draws the eye away from where lip-sync artifacts show.
 
 ### Split-screen caption positioning
 

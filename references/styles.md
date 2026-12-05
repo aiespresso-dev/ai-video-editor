@@ -4,6 +4,10 @@ Use whichever is closest to the user's reference reels, then adjust to match. If
 
 ---
 
+**Captions in every style:** the default is `phrase_build` (`impact` optional), see `editing-rules.md`. Hide captions while a graphic headline shows the same words.
+
+---
+
 ## 1. Full-screen talking head (simple, fast to make)
 
 The speaker fills the frame. Minimal graphics, maximum personal connection.
@@ -31,7 +35,7 @@ The speaker fills the frame. Minimal graphics, maximum personal connection.
 The first version usually has too many flashes, zooms and layout changes. This style wins with calm, clean, readable editing.
 
 ### AI mode adaptations
-- Captions become mandatory and larger (move from under-chin to lower-third with accent colour).
+- Captions become mandatory on face shots and larger, with an accent keyword.
 - Add more frequent zoom punch-ins (+8–15%) to create visual changes without leaving the face.
 - Increase caption animation speed — word-by-word pop is preferred.
 - Consider adding a subtle branded border/frame to give the AI face context.
@@ -81,7 +85,7 @@ A graphic in the top half changes constantly, matched to the words. The speaker 
 - This is the **recommended default for AI content tutorials**. The split screen naturally reduces face prominence.
 - Top half provides constant visual changes that distract from the AI face in the bottom half.
 - Caption placement on the divider line pulls the eye to the centre, away from both the AI face and its edges.
-- More frequent top-half changes (every 3–5 s instead of every 5–8 s).
+- Top half: new build every 1.5–2 s, full change every 3–5 s.
 - Consider making the split 60/40 (larger graphic area) to further reduce face area.
 
 ### Recorded mode (default)

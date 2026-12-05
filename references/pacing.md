@@ -21,12 +21,12 @@ A 78-second reel (the optimal Instagram length from our analysis) maps to:
 | Segment | Time | Duration | Energy | Avg cut interval |
 |---------|------|----------|--------|-----------------|
 | Hook | 0:00–0:08 | 8 s | 10 | 2–3 s |
-| Setup | 0:08–0:16 | 8 s | 8 | 4–5 s |
-| Core 1 | 0:16–0:30 | 14 s | 6 | 8–10 s |
-| Core 2 | 0:30–0:42 | 12 s | 7 | 6–8 s |
+| Setup | 0:08–0:16 | 8 s | 8 | 3–4 s |
+| Core 1 | 0:16–0:30 | 14 s | 6 | 4–5 s |
+| Core 2 | 0:30–0:42 | 12 s | 7 | 4–5 s |
 | Payoff | 0:42–0:58 | 16 s | 9 | 3–5 s |
-| Settle | 0:58–1:06 | 8 s | 6 | 8–10 s |
-| CTA | 1:06–1:18 | 12 s | 9 | 4–6 s |
+| Settle | 0:58–1:06 | 8 s | 6 | 4–5 s |
+| CTA | 1:06–1:18 | 12 s | 9 | 3–4 s |
 
 ### Long-form (10–15 min)
 
@@ -48,20 +48,28 @@ Time     Energy  Label
 
 ## Pacing rules
 
-### Cut interval by context
+### Builds and scene changes
+
+Two separate clocks:
+
+| Clock | Target |
+|-------|--------|
+| **Build:** something new appears (text, icon pop, element sliding in) | every 1.5–2 s |
+| **Scene change:** the full scene or layout changes | every 3–5 s |
+| **Hold:** a finished build stays up before the cut | up to 2 s |
+
+### Scene change interval by context
 
 | Context | Target interval | Notes |
 |---------|----------------|-------|
 | Hook (first 10 s) | 2–4 s | Maximum visual changes, every frame counts |
-| Opening (10–30 s) | 8–10 s | Establish the topic, still energetic |
-| Explanation sections | 15–20 s | Let ideas breathe, one shot per idea |
-| Demo / proof | 10–12 s | Show results, keep interest |
+| Opening (10–30 s) | 3–5 s | Establish the topic, still energetic |
+| Explanation sections | 4–5 s | The valley: slower end of the range, builds keep going |
+| Demo / proof | 3–5 s | Show results, keep interest |
 | Emphasis burst | 0.5–1 s clusters (3–5 rapid cuts) | Punctuate a key moment, then return to normal |
-| CTA / close | 5–8 s | Re-energise for the ask |
+| CTA / close | 3–4 s | Re-energise for the ask |
 
-### Segment duration
-
-Target 8–14 seconds before a **visual change** (not necessarily a cut — a new graphic animating in counts). Anything longer than 14 s without visual change loses short-form viewers.
+The energy arc keeps its shape: spikes at the hook and CTA, a valley in the middle.
 
 ### What counts as a visual change
 
@@ -81,10 +89,10 @@ AI-generated footage needs faster pacing to mask artifacts and compensate for fl
 
 | Parameter | Recorded mode | AI mode | Reason |
 |-----------|--------------|---------|--------|
-| Average shot length | 3–8 s | 1–3 s | Prevent fixation on AI face |
+| Average shot length | 3–5 s | Face 1–3 s, graphics 3–5 s | Prevent fixation on AI face |
 | Max bare face duration | No limit | 3–4 s | AI artifacts become visible with sustained viewing |
-| Layout change frequency | Every 10–14 s | Every 5–8 s | More visual variety compensates for less natural motion |
-| Caption density | Match reference | Every spoken phrase | Captions draw eye from face |
+| Full scene change | Every 3–5 s | Every 3–5 s | Same rhythm; face shots are also bound by the limit above |
+| Caption density | Match reference | Every face shot; headline is the caption on graphic scenes | Captions draw eye from face |
 | SFX frequency | 1 every 3–5 s | 1 every 2–3 s | Compensate for flat delivery |
 | Music presence | Subtle bed | Stronger presence, more dynamic | Fill the energy gap from AI voice |
 
@@ -103,19 +111,18 @@ Divide `D` into segments using the appropriate template (short-form or long-form
 For each segment, compute the target cut interval:
 
 ```python
-def target_interval(energy, mode):
-    """Energy 1-10 → target seconds between cuts."""
-    if mode == "ai_generated":
-        # AI mode: shorter intervals across the board
-        return max(1.0, 10.0 - (energy * 0.9))
-    else:
-        # Recorded mode: more natural spacing
-        return max(2.0, 20.0 - (energy * 1.8))
+def target_interval(energy):
+    """Energy 1-10 → target seconds between full scene changes (hook may go to 2 s)."""
+    return max(3.0, min(5.0, 6.5 - energy * 0.35))
 ```
 
-Energy 10 → 1.0 s (AI) / 2.0 s (recorded)
-Energy 5 → 5.5 s (AI) / 11.0 s (recorded)
-Energy 1 → 9.1 s (AI) / 18.2 s (recorded)
+Energy 10 → 3.0 s
+Energy 6 → 4.4 s
+Energy 4 → 5.0 s
+
+AI face shots are cut or covered within 3–4 s regardless. Inside a held scene, add a build every 1.5–2 s.
+
+**Tool support:** `cut_engine.py` (`ENERGY_TO_INTERVAL`) still uses the older, slower intervals. Until it is updated, add the missing scene changes and builds in the graphics and compositing step.
 
 ### Step 3: Place cuts at word boundaries
 

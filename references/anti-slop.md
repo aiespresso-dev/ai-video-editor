@@ -43,11 +43,12 @@ Slop is the default look an AI agent produces when given minimal instruction. It
 
 | Problem | What it looks like | Fix |
 |---|---|---|
-| **Full sentences as captions** | Captions show 10+ words at a time, the whole sentence | 2-3 words at a time max. One thought chunk per caption. |
+| **Full sentences as captions** | Captions show 10+ words at a time, the whole sentence | One thought chunk per caption. `phrase_build` builds one short phrase word by word; `impact` shows 1-3 words. |
 | **Static captions** | Captions just appear and disappear — no animation, no rhythm | Word-by-word or chunk-by-chunk pop-in. Each word appears on its beat. |
-| **Captions over faces** | Text blocks covering the speaker's eyes or mouth | Captions go in the lower third (below chin) or above the head. Never over the face. |
-| **No keyword highlighting** | Every word is the same color — nothing stands out | Highlight 1-2 keywords per phrase in accent color. Prices, names, action words. |
+| **Captions over faces** | Text blocks covering the speaker's eyes or mouth | Position follows the layout: below the chin, on the split divider or above the head. Never over the face. |
+| **No keyword highlighting** | Every word is the same color — nothing stands out | One keyword per phrase in accent color (gradient or italic). Prices, names, action words. |
 | **Captions outside safe area** | Text too close to screen edges where platform UI overlaps | Respect safe areas: top 200px, bottom 350px, right 140px clear for social platform buttons. |
+| **Duplicate text** | Caption repeats the words of the graphic headline | Hide the caption; the headline is the caption. |
 | **Mismatched timing** | Caption appears before or after the word is spoken | Caption must appear on the exact frame the word starts. ±2 frames tolerance max. |
 
 ## Sound slop
@@ -67,9 +68,15 @@ Slop is the default look an AI agent produces when given minimal instruction. It
 |---|---|---|
 | **Same shot length** | Every shot is the same 3-4 seconds — metronomic feel | Vary shot lengths: 1s, 3s, 2s, 4s, 1.5s. Follow the energy arc. |
 | **Long holds on AI face** (AI mode only) | The AI avatar face is visible for 5+ seconds with no visual change | Max 3-4 seconds of bare AI face. Add overlay, caption motion, or cutaway. Does not apply to recorded footage. |
-| **No visual change on screen** | 3+ seconds pass with nothing new appearing or moving | Something should change every 1-2 seconds in AI mode, 2-3 seconds in recorded mode. |
+| **No visual change on screen** | 2+ seconds pass with nothing new, other than a finished build being held | Something new builds every 1.5-2 seconds. A finished build may hold up to 2 seconds. |
 | **Abrupt ending** | Video just stops — no closing graphic, no final moment | End with a clear CTA card or closing graphic. Hold for 1-2 seconds after last word. |
 | **Dead air** | Silence gaps longer than 0.5 seconds | Music fills every gap. Max pause 0.45s. Only exception: one deliberate dramatic beat. |
+
+## Graphics slop
+
+| Problem | What it looks like | Fix |
+|---|---|---|
+| **Text card instead of product** | A plain card listing features | Show the product doing the action: app window, timeline, progress bar, typing prompt. |
 
 ## Content slop
 

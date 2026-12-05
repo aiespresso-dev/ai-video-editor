@@ -53,19 +53,21 @@ These are listed in order of impact. Apply all of them.
 
 ### 1. Aggressive caption coverage (MANDATORY)
 
-Captions are not optional in AI mode. They are the primary tool for directing the viewer's gaze away from the face.
+Captions are mandatory on face shots; on graphic scenes, the headline is the caption. On face shots they are the primary tool for directing the viewer's gaze away from the face.
 
 - **Size:** 20–30% larger than recorded-mode defaults. Fill ~45% of frame width.
-- **Position:** lower third, overlapping or just below the chin area — this pulls the eye down from the mouth.
-- **Animation:** word-by-word pop-in with accent colour on keywords. The motion of appearing text is itself an attention magnet.
-- **Coverage:** every spoken phrase gets a caption. No uncaptioned speech.
-- **Keyword colouring:** highlight 1–2 keywords per sentence in the accent colour. This creates a secondary visual rhythm that competes with (and wins over) scrutiny of the face.
+- **Style:** `phrase_build` by default (`impact` optional), see `references/editing-rules.md`.
+- **Position:** follows the layout. On a full-frame face, just below the chin or on the chest pulls the eye down from the mouth.
+- **Animation:** word-by-word build with an accent keyword. The motion of appearing text is itself an attention magnet.
+- **Coverage:** every spoken phrase is readable on screen. Face shots always carry captions.
+- **No duplicates:** hide captions while a graphic headline shows the same words. The headline counts as the caption for sound-off viewing.
+- **Keyword accent:** one keyword per phrase in the brand accent (gradient or italic). This creates a secondary visual rhythm that competes with (and wins over) scrutiny of the face.
 
 ### 2. Short shot length
 
 Never hold on the AI face for more than 3–4 seconds without a visual change.
 
-- Average shot length: 1–3 seconds.
+- Face shots: 1–3 seconds. Graphic scenes: full scene change every 3–5 seconds, with a new build every 1.5–2 seconds (`references/pacing.md`).
 - If the face must stay on screen longer, add an overlay (graphic, caption highlight, icon) that changes every 1–2 seconds.
 - Use zoom punch-ins (+8–15%) on alternate cuts to create visual variety even with the same face footage.
 

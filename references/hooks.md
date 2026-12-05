@@ -11,6 +11,8 @@ The first 3–5 seconds decide whether a viewer stays. Every edit must open with
 | 0–3 s | **Topic clear** — viewer knows what this video is about | Text / voice |
 | 0–5 s | **Value proposition** — viewer knows why they should keep watching | All layers |
 
+**Every hook must include a concrete visual (product doing the action, demo, or object) within 3 seconds.** Text alone does not count. This applies to every formula below.
+
 Never fade in. Never start with silence. Never start with "Hey guys". The first frame must already be interesting.
 
 ---
@@ -121,10 +123,42 @@ Show the finished product immediately. Strongest proof-based hook.
 
 ---
 
+## Formula 6: Self-Proof
+
+The video itself demonstrates the claim: the viewer is already watching the evidence.
+
+| Second | Visual | Audio | Text |
+|--------|--------|-------|------|
+| 0 | The effect or result being claimed, running on this video | Voice: "This video was edited entirely by AI." | The claim, one accent keyword |
+| 1–3 | Each thing named happens as it is said (captions, motion graphics, cards flying) | Voice names them one by one | Short labels or captions |
+| 3–5 | Show how: the raw timeline or the tool at work | Voice opens the explanation | Method or tool name |
+
+**Best for:** Editing, AI and design tools, any skill the video can show on itself.
+**Rule:** only claim what this video really does.
+
+---
+
+## Formula 7: Downloadable Object
+
+Name a concrete thing the viewer can get.
+
+| Second | Visual | Audio | Text |
+|--------|--------|-------|------|
+| 0 | The claim or promise in large type, with the speaker or product | Voice names the object ("download my … ") | Object name |
+| 1–3 | The object appears and opens (a file downloads, its folder opens) | Voice states what it gets the viewer | File name |
+| 3–5 | What is inside starts working | Voice opens the curiosity gap | Result |
+
+**Best for:** Templates, skills, prompt packs, courses, lead magnets.
+**Rule:** the object must exist and be obtainable. No invented guarantees or scarcity.
+
+---
+
 ## Choosing a formula
 
 | Content type | First choice | Backup |
 |-------------|-------------|--------|
+| Video / AI tool demo | Self-Proof | Result First |
+| Template / download / lead magnet | Downloadable Object | Direct Address + Promise |
 | Tutorial / how-to | Direct Address + Promise | Curiosity → Context → Proof → Value |
 | Listicle / tips | List Reveal | Curiosity → Context → Proof → Value |
 | Tool review | Curiosity → Context → Proof → Value | Result First |

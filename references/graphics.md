@@ -62,7 +62,7 @@ Use these standard layouts. Each is a compositable arrangement of video and grap
 - Subject fills the entire 1080×1920 frame.
 - Face sits in the upper 40 %, chest/shoulders in the lower portion.
 - Slow push-in (3–6 % scale over the shot) keeps it alive.
-- Captions: lower third, under the chin, inside safe area.
+- Captions: under the chin, on the chest or above the head, inside safe area.
 - Graphics: simple overlays in the lower third on a dark rounded panel.
 
 ### 2. Split-screen (tutorial format)
@@ -114,7 +114,7 @@ When editing AI-generated footage, the visual composition must strategically min
 
 - **Maximum continuous AI face time: 3–4 seconds.** Never show the AI avatar's face without any overlay, caption, or graphic for more than 3–4 s continuously.
 - **Rotation pattern:** face close-up → face + graphic overlay → full-screen graphic → text screen → face with large caption → repeat. Vary the cycle length.
-- **Caption coverage:** in AI mode, captions are positioned to overlap the chin/mouth area, drawing the eye from imperfect lip-sync to the text.
+- **Caption coverage:** on face shots, captions sit near the chin (never over the mouth), drawing the eye from imperfect lip-sync to the text. On graphic scenes, the headline is the caption.
 - **B-roll frequency:** cut to graphics, text screens, or B-roll at least every 4–5 s to break up the AI face.
 - **Split-screen advantage:** the split-screen layout naturally halves the face area, reducing artifact visibility. Prefer this for tutorial-style AI content.
 
